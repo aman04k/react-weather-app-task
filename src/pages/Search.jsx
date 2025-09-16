@@ -89,7 +89,6 @@ const Search = () => {
         </>
       )}
 
-      {/* Custom CSS for hover effect */}
       <style>
         {`
           .forecast-card:hover {

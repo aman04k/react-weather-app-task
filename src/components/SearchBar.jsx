@@ -1,4 +1,3 @@
-/* components/SearchBar.jsx */
 const SearchBar = ({ city, setCity, onSearch }) => {
   return (
     <div className="input-group mb-3 w-50 mx-auto">
